@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隐私政策 — 时迹 (TimeTrace)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --card: #f5f5f7;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --fg: #f5f5f7;
+        --muted: #a1a1a6;
+        --card: #1c1c1e;
+        --accent: #2997ff;
+        --border: #38383a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+    }
+    h1 { font-size: 2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.3rem; margin-top: 32px; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin: 20px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    nav { margin-bottom: 16px; font-size: 0.92rem; }
+    hr { border: none; border-top: 1px solid var(--border); margin: 48px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav><a href="./index.html">← 返回技术支持 / Back to Support</a></nav>
+    <header>
+      <h1>隐私政策 / Privacy Policy</h1>
+      <div class="meta">应用名称：时迹 (TimeTrace) &nbsp;|&nbsp; 开发者：Qihang Duan &nbsp;|&nbsp; 生效日期：2026年12月12日</div>
+    </header>
+
+    <div class="card">
+      <strong>核心承诺：</strong>时迹（TimeTrace）是一款注重隐私的个人时间记录应用。<strong>我们不收集、不存储、不上传、不出售您的任何个人数据</strong>，也不集成任何第三方广告或数据分析 SDK。您的所有时间记录与敏感权限数据仅保留在您的设备本地及您个人的 iCloud 账户中。
+    </div>
+
+    <h2>1. 数据存储与同步</h2>
+    <ul>
+      <li><strong>本地存储：</strong>您的时间记录、分类、标签、目标与设置均保存在设备本地沙盒中，支持完全离线使用。</li>
+      <li><strong>iCloud 同步（可选）：</strong>如您开启 iCloud 同步，数据将直接存储在您个人的 Apple iCloud Drive 容器中，由 Apple 隐私架构保护，开发者无法访问或读取您的 iCloud 数据。</li>
+      <li><strong>数据导出与删除：</strong>您随时可以在应用内导出 JSON/CSV 备份，或随时删除单条记录及全部本地/iCloud 数据。</li>
+    </ul>
+
+    <h2>2. 系统权限使用说明（均为可选）</h2>
+    <p>为实现「尽量零手动」的自动时间记录体验，时迹会在您主动开启对应功能时请求以下系统权限，所有数据处理均在设备端本地完成：</p>
+    <ul>
+      <li><strong>Apple 健康（HealthKit）：</strong>仅用于读取您的睡眠、体能训练、步行、正念及刷牙等健康记录，以自动生成对应的时间记录。我们严格遵守 Apple HealthKit 规范，绝不会将健康数据用于广告、营销或共享给任何第三方。</li>
+      <li><strong>位置服务（CoreLocation）：</strong>仅在您开启「常去地点围栏」或「外出行踪建议」时使用，用于在设备端识别到达/离开自定义地点及停留建议，位置坐标不上传至任何外部服务器。</li>
+      <li><strong>运动与健身（CoreMotion）：</strong>仅在您开启「自动通勤识别」时读取系统运动协处理器的历史步行/乘车/驾车/骑行状态，以自动记录通勤时长。</li>
+      <li><strong>日历（EventKit）：</strong>仅以只读方式在时间块视图中叠加显示系统日历日程，并提供可选补录建议，不会修改或上传您的日历内容。</li>
+      <li><strong>通知（UserNotifications）：</strong>仅用于本地推送单次计时超时提醒与每日/每周时间预算超限提醒，不涉及远程推送服务器。</li>
+    </ul>
+
+    <h2>3. 第三方服务与追踪</h2>
+    <p>时迹不包含任何第三方广告网络、用户行为统计 SDK 或跨应用追踪机制，不会收集设备广告标识符（IDFA）。</p>
+
+    <h2>4. 联系我们</h2>
+    <p>如您对本隐私政策有任何疑问或建议，请通过邮件联系开发者：<a href="mailto:timetrace@kurox.cn">timetrace@kurox.cn</a></p>
+
+    <hr>
+
+    <h1>Privacy Policy (English)</h1>
+    <div class="meta">App: TimeTrace (时迹) &nbsp;|&nbsp; Developer: Qihang Duan &nbsp;|&nbsp; Effective Date: December 12, 2026</div>
+
+    <div class="card">
+      <strong>Our Commitment:</strong> TimeTrace is built with privacy first. <strong>We do not collect, transmit, store on external servers, or sell any of your personal data.</strong> There are no third-party analytics or advertising SDKs in TimeTrace.
+    </div>
+
+    <h2>1. Data Storage &amp; Sync</h2>
+    <ul>
+      <li><strong>On-Device Storage:</strong> All time logs, categories, tags, goals, and preferences are stored locally on your device and work completely offline.</li>
+      <li><strong>iCloud Sync (Optional):</strong> When enabled, your data syncs exclusively through your personal Apple iCloud Drive container. The developer has no access to your iCloud data.</li>
+      <li><strong>Export &amp; Control:</strong> You can export your data anytime in JSON or CSV format, or delete any/all records at your discretion.</li>
+    </ul>
+
+    <h2>2. Optional System Permissions</h2>
+    <p>All optional permissions are processed strictly on-device to power automated time tracking:</p>
+    <ul>
+      <li><strong>Apple Health (HealthKit):</strong> Read-only access to sleep, workouts, walking, mindfulness, and toothbrushing records to create corresponding time entries. Health data is never used for advertising, marketing, or shared with third parties.</li>
+      <li><strong>Location (CoreLocation):</strong> Used only if you enable geofences or visit suggestions, processed on-device without transmitting coordinates to external servers.</li>
+      <li><strong>Motion &amp; Fitness (CoreMotion):</strong> Used only if you enable automatic commute detection via the device motion coprocessor.</li>
+      <li><strong>Calendars (EventKit):</strong> Read-only access to overlay calendar events on your timeline and offer optional log suggestions.</li>
+      <li><strong>Notifications:</strong> Local notifications only, for timer duration reminders and budget alerts.</li>
+    </ul>
+
+    <h2>3. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:timetrace@kurox.cn">timetrace@kurox.cn</a>.</p>
+  </div>
+</body>
+</html>
